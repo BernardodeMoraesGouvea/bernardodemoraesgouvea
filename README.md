@@ -12,6 +12,22 @@ Gosto de tecnologia, programação e de transformar ideias em projetos. Estou se
 <img src="https://skillicons.dev/icons?i=html,css,js,git,python,nodejs,npm,mysql,postgresql,windows,linux,mint" />
 </div>
 
+💻 Front-end
+
+!HTML5 !CSS3 !JavaScript
+
+⚙️ Back-end
+
+!Node.js
+
+🖥️ Sistemas Operacionais
+
+!Linux !Linux Mint
+
+🔧 Ferramentas
+
+!Git !GitHub !VS Code
+
 📊 Estatísticas do GitHub
 
 <div align="center">
