@@ -19,12 +19,6 @@ Gosto de tecnologia, programação e de transformar ideias em projetos. Estou se
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BernardodeMoraesGouvea&layout=compact&theme=tokyonight"/>
 </div>
 
-📌 Projetos
-Projeto Livros
-Projeto Pets
-API de Agendamento
-Gestão de Alunos
-
 <p align="center">
 <i>🚀 Sempre aprendendo, desenvolvendo e evoluindo!</i>
 </p>
