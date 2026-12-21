@@ -1,50 +1,30 @@
-👨‍💻 Bernardo de Moraes Gouvêa
+👨🏻‍💻 Bernardo de Moraes Gouvêa
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=23&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+seja+bem-vindo+ao+meu+perfil!;Desenvolvedor+Web+Full+Stack;Transformando+ideias+em+c%C3%B3digo!" alt="Animação de apresentação" />
-</p>
+Desenvolvedor Web Full Stack
 
-🚀 Sobre mim
+Me chamo Bernardo de Moraes Gouvêa, sou profissional da área de Tecnologia da Informação e Técnico em Informática para Internet. Tenho interesse em desenvolvimento Web Full Stack, criação de aplicações, desenvolvimento de APIs e Sistemas Operacionais.
 
-Olá! Sou Bernardo de Moraes Gouvêa, profissional da área de Tecnologia da Informação e Desenvolvedor Web Full Stack.
+Gosto de tecnologia, programação e de transformar ideias em projetos. Estou sempre buscando adquirir novos conhecimentos, desenvolver minhas habilidades e evoluir como profissional na área de desenvolvimento de software.
 
-Sou Técnico em Informática para Internet e tenho interesse em desenvolvimento de aplicações web, construção de APIs, sistemas e soluções tecnológicas.
+🤖 Linguagens e Tecnologias
 
-Gosto de aprender novas tecnologias, desenvolver projetos práticos e aprimorar continuamente minhas habilidades em programação.
-
-💻 Atuação com desenvolvimento Web Full Stack.
-🌐 Interesse em desenvolvimento Front-end e Back-end.
-⚙️ Conhecimentos em JavaScript, HTML e CSS.
-🖥️ Interesse em Sistemas Operacionais e infraestrutura de TI.
-📚 Sempre buscando aprender e evoluir profissionalmente.
-🛠️ Tecnologias e ferramentas
-Linguagens e desenvolvimento Web
-
-<p align="left">
+<div align="left">
 <img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
+</div>
 
-Ferramentas
+📊 Estatísticas
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+<div align="center">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=BernardodeMoraesGouvea&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BernardodeMoraesGouvea&layout=compact&theme=tokyonight"/>
+</div>
 
-📊 Estatísticas do GitHub
-
-<p align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=BernardodeMoraesGouvea&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BernardodeMoraesGouvea&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=BernardodeMoraesGouvea&theme=tokyonight" />
-</p>
+📌 Projetos
+Projeto Livros
+Projeto Pets
+API de Agendamento
+Gestão de Alunos
 
 <p align="center">
-<i>"A tecnologia transforma ideias em realidade. O aprendizado contínuo transforma desenvolvedores em profissionais melhores."</i>
-</p>
-
-<p align="center">
-Obrigado pela visita! 🚀
+<i>🚀 Sempre aprendendo, desenvolvendo e evoluindo!</i>
 </p>
