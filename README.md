@@ -7,10 +7,3 @@ Linguagens e Tecnologias
 <div align="left">
 <img src="https://skillicons.dev/icons?i=html,css,js,git,python,nodejs,npm,mysql,postgresql,windows,linux,mint" />
 </div>
-
-Estatísticas
-
-<div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=BernardodeMoraesGouvea&show_icons=true&theme=tokyonight&locale=pt-br"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BernardodeMoraesGouvea&layout=compact&theme=tokyonight&locale=pt-br"/>
-</div>
