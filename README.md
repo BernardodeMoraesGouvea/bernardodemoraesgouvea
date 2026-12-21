@@ -1,4 +1,4 @@
-Bernardo de Moraes Gouvêa
+<div font-size: 90px>Bernardo de Moraes Gouvêa</div>
 
 Desenvolvedor Web Full Stack
 
