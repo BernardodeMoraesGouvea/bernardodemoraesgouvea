@@ -2,11 +2,13 @@ Me chamo Bernardo de Moraes Gouvêa, sou profissional da área de Tecnologia da 
 
 Gosto de tecnologia, programação e de transformar ideias em projetos. Estou sempre buscando adquirir novos conhecimentos, desenvolver minhas habilidades e evoluir como profissional na área de desenvolvimento de software.
 
-Linguagens, Tecnologias e Estatísticas:
+Linguagens e Tecnologias
 
 <div align="left">
 <img src="https://skillicons.dev/icons?i=html,css,js,git,python,nodejs,npm,mysql,postgresql,windows,linux,mint" />
 </div>
+
+Estatísticas
 
 <div align="center">
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=BernardodeMoraesGouvea&show_icons=true&theme=tokyonight&locale=pt-br"/>
