@@ -1,5 +1,4 @@
 👨‍💻 Bernardo de Moraes Gouvêa
-Desenvolvedor Web Full Stack | Técnico em Informática para Internet | Profissional de TI
 
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=23&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+seja+bem-vindo+ao+meu+perfil!;Desenvolvedor+Web+Full+Stack;Transformando+ideias+em+c%C3%B3digo!" alt="Animação de apresentação" />
