@@ -18,7 +18,3 @@ Gosto de tecnologia, programação e de transformar ideias em projetos. Estou se
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=BernardodeMoraesGouvea&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BernardodeMoraesGouvea&layout=compact&theme=tokyonight"/>
 </div>
-
-<p align="center">
-<i>🚀 Sempre aprendendo, desenvolvendo e evoluindo!</i>
-</p>
