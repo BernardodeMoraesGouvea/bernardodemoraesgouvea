@@ -1,6 +1,6 @@
 👨🏻‍💻 Bernardo de Moraes Gouvêa
 
-Desenvolvedor Web Full Stack
+Desenvolvedor Web FullStack
 
 Me chamo Bernardo de Moraes Gouvêa, sou profissional da área de Tecnologia da Informação e Técnico em Informática para Internet. Tenho interesse em desenvolvimento Web Full Stack, criação de aplicações, desenvolvimento de APIs e Sistemas Operacionais.
 
