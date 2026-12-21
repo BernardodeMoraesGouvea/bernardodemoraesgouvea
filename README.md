@@ -12,7 +12,6 @@ Gosto de tecnologia, programação e de transformar ideias em projetos. Estou se
 <img src="https://skillicons.dev/icons?i=html,css,js,git,python,nodejs,npm,mysql,postgresql,windows,linux,mint" />
 </div>
 
-
 📊 Estatísticas
 
 <div align="center">
