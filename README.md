@@ -12,9 +12,9 @@ Gosto de tecnologia, programação e de transformar ideias em projetos. Estou se
 <img src="https://skillicons.dev/icons?i=html,css,js,git,python,nodejs,npm,mysql,postgresql,windows,linux,mint" />
 </div>
 
-📊 Estatísticas
+📊 Estatísticas do GitHub
 
 <div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=BernardodeMoraesGouvea&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BernardodeMoraesGouvea&layout=compact&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=BernardodeMoraesGouvea&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BernardodeMoraesGouvea&layout=compact&theme=tokyonight&locale=pt-br"/>
 </div>
