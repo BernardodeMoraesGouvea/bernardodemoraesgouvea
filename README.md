@@ -12,23 +12,7 @@ Gosto de tecnologia, programação e de transformar ideias em projetos. Estou se
 <img src="https://skillicons.dev/icons?i=html,css,js,git,python,nodejs,npm,mysql,postgresql,windows,linux,mint" />
 </div>
 
-💻 Front-end
-
-!HTML5 !CSS3 !JavaScript
-
-⚙️ Back-end
-
-!Node.js
-
-🖥️ Sistemas Operacionais
-
-!Linux !Linux Mint
-
-🔧 Ferramentas
-
-!Git !GitHub !VS Code
-
-📊 Estatísticas do GitHub
+📊 Estatísticas
 
 <div align="center">
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=BernardodeMoraesGouvea&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br"/>
