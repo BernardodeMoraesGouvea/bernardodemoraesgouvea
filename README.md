@@ -9,7 +9,7 @@ Gosto de tecnologia, programação e de transformar ideias em projetos. Estou se
 🤖 Linguagens e Tecnologias
 
 <div align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,git,python,nodejs,mysql,linux" />
+<img src="https://skillicons.dev/icons?i=html,css,js,git,python,nodejs,mysql,linux,linuxmint" />
 </div>
 
 📊 Estatísticas
