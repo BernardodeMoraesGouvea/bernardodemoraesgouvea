@@ -30,7 +30,6 @@ Ferramentas
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
-Acessar repositório
 📊 Estatísticas do GitHub
 
 <p align="center">
@@ -40,16 +39,6 @@ Acessar repositório
 
 <p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=BernardodeMoraesGouvea&theme=tokyonight" />
-</p>
-
-🌐 Vamos nos conectar?
-
-Estou aberto a conhecer pessoas, compartilhar conhecimentos e explorar oportunidades na área de tecnologia.
-
-<p align="center">
-<a href="https://github.com/BernardodeMoraesGouvea">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
 </p>
 
 <p align="center">
