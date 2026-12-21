@@ -30,31 +30,6 @@ Ferramentas
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
-📂 Projetos em destaque
-
-Aqui estão alguns dos projetos que desenvolvi e disponibilizei no GitHub.
-
-📚 Projeto Livros
-
-Aplicação dividida em Front-end e Back-end, com foco no desenvolvimento de uma solução web relacionada ao gerenciamento de livros.
-
-Frontend – Projeto Livros
-Backend – Projeto Livros
-🐶 Projeto Pets
-
-Projeto com estrutura separada entre Front-end e Back-end, voltado ao desenvolvimento de uma aplicação relacionada ao universo pet.
-
-Frontend – Projeto Pets
-Backend – Projeto Pets
-📅 API de Agendamento
-
-Projeto voltado ao desenvolvimento de uma API para gerenciamento de agendamentos.
-
-Acessar repositório
-🎓 Gestão de Alunos
-
-Projeto de desenvolvimento Front-end relacionado ao gerenciamento de alunos.
-
 Acessar repositório
 📊 Estatísticas do GitHub
 
