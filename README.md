@@ -5,5 +5,5 @@ Estou sempre buscando adquirir novos conhecimentos, desenvolver minhas habilidad
 Linguagens e Tecnologias
 
 <div align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,json,git,python,nodejs,npm,mysql,postgresql,windows,linux,mint" />
+<img src="https://skillicons.dev/icons?i=html,css,js,git,python,nodejs,npm,mysql,postgresql,windows,linux,mint" />
 </div>
