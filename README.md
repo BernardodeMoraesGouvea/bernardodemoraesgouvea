@@ -72,7 +72,7 @@ Gosto de transformar ideias em aplicações funcionais, unindo interfaces intuit
 - Aprimorando minhas habilidades em desenvolvimento front-end e back-end.<br>
 - Praticando a criação e integração de APIs com bancos de dados relacionais.<br>
 - Organizando projetos para melhorar legibilidade, manutenção e reutilização de código.<br>
-- Explorando novas ferramentas e boas práticas do desenvolvimento de software.<br>
+- Explorando novas ferramentas e boas práticas do desenvolvimento de software.<br><br>
 🤝 Vamos nos conectar?<br>
 Fique à vontade para explorar meus repositórios, acompanhar minha evolução e conhecer os projetos que venho desenvolvendo.
 <div align="center">
