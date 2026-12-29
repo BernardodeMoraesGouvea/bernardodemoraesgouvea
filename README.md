@@ -11,7 +11,7 @@ BernardodeMoraesGouvea/BernardodeMoraesGouvea.
     <img src="https://img.shields.io/badge/Status-Sempre%20aprendendo-0891B2?style=for-the-badge" alt="Sempre aprendendo" />
   </p>
 </div>
-_______________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
 👨‍💻 Sobre mim<br>
 Olá! Sou Bernardo de Moraes Gouvêa, profissional de TI e Técnico em Informática para Internet, com foco no desenvolvimento Web Full Stack.
 
@@ -23,7 +23,7 @@ Gosto de transformar ideias em aplicações funcionais, unindo interfaces intuit
 - 🗄️ Banco de dados: integração com MySQL.
 - 🖥️ Outros interesses: informática, sistemas operacionais e tecnologia.
 - 🚀 Objetivo: evoluir continuamente e criar soluções úteis, organizadas e bem construídas.
-_______________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
 🛠️ Tecnologias e ferramentas
 <div align="center">
   <h3>Front-end</h3>
@@ -36,7 +36,7 @@ ________________________________________________________________________________
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </div>
-_______________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
 🚀 Projetos em destaque
 <table>
   <tr>
@@ -70,19 +70,19 @@ ________________________________________________________________________________
     </td>
   </tr>
 </table>
-_______________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
 📊 Estatísticas do GitHub
 <div align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=BernardodeMoraesGouvea&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BernardodeMoraesGouvea&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
 </div>
-_______________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
 🎯 O que estou desenvolvendo<br>
 - Aprimorando minhas habilidades em desenvolvimento front-end e back-end.<br>
 - Praticando a criação e integração de APIs com bancos de dados relacionais.<br>
 - Organizando projetos para melhorar legibilidade, manutenção e reutilização de código.<br>
 - Explorando novas ferramentas e boas práticas do desenvolvimento de software.<br><br>
-_______________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
 🤝 Vamos nos conectar?<br>
 Fique à vontade para explorar meus repositórios, acompanhar minha evolução e conhecer os projetos que venho desenvolvendo.
 <div align="center">
