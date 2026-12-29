@@ -10,7 +10,7 @@ BernardodeMoraesGouvea/BernardodeMoraesGouvea.
     <img src="https://img.shields.io/badge/Focus-Desenvolvimento%20Web-2563EB?style=for-the-badge" alt="Foco em desenvolvimento web" />
     <img src="https://img.shields.io/badge/Status-Sempre%20aprendendo-0891B2?style=for-the-badge" alt="Sempre aprendendo" />
   </p>
-</div>👨‍💻 Sobre mim
+</div>👨‍💻 Sobre mim<br>
 Olá! Sou Bernardo de Moraes Gouvêa, profissional de TI e Técnico em Informática para Internet, com foco no desenvolvimento Web Full Stack.
 
 Gosto de transformar ideias em aplicações funcionais, unindo interfaces intuitivas, lógica de programação, APIs e bancos de dados. Aqui compartilho projetos, estudos e experimentos que fazem parte da minha evolução na área de tecnologia.
