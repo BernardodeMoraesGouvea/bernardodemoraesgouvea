@@ -68,12 +68,12 @@ Gosto de transformar ideias em aplicações funcionais, unindo interfaces intuit
 <div align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=BernardodeMoraesGouvea&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BernardodeMoraesGouvea&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
-</div><br>🎯 O que estou desenvolvendo<br>
+</div>🎯 O que estou desenvolvendo<br>
 - Aprimorando minhas habilidades em desenvolvimento front-end e back-end.<br>
 - Praticando a criação e integração de APIs com bancos de dados relacionais.<br>
 - Organizando projetos para melhorar legibilidade, manutenção e reutilização de código.<br>
 - Explorando novas ferramentas e boas práticas do desenvolvimento de software.<br>
-🤝 Vamos nos conectar?
+🤝 Vamos nos conectar?<br>
 Fique à vontade para explorar meus repositórios, acompanhar minha evolução e conhecer os projetos que venho desenvolvendo.
 <div align="center">
   <a href="https://github.com/BernardodeMoraesGouvea?tab=repositories">
